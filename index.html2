@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>วัดพระศรีรัตนมหาธาตุวรมหาวิหาร (วัดใหญ่) - เมืองสองแคว</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="hero-section">
+        <div class="hero-content">
+            <h1>วัดพระศรีรัตนมหาธาตุวรมหาวิหาร</h1>
+            <p>หรือที่ชาวเมืองเรียกกันว่า **"วัดใหญ่"**</p>
+            <p class="subtitle">สถานที่ศักดิ์สิทธิ์คู่เมืองสองแคว จ.พิษณุโลก</p>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section id="about" class="section-container">
+            <h2>ประวัติความเป็นมา</h2>
+            <div class="content-text">
+                <p>วัดพระศรีรัตนมหาธาตุวรมหาวิหารเป็นพระอารามหลวงชั้นเอก ชนิดวรมหาวิหาร ตั้งอยู่ริมแม่น้ำน่านฝั่งตะวันออกในตัวเมืองพิษณุโลก สร้างขึ้นในสมัยสุโขทัย ราวปี พ.ศ. 1900 โดยพระมหาธรรมราชาที่ 1 (พญาลิไท) เป็นศูนย์รวมจิตใจของชาวเมืองและเป็นสถานที่ประดิษฐานพระพุทธรูปสำคัญของชาติ</p>
+                
+                <p id="historyMoreText" style="display: none;">
+                    ภายในพระวิหารเป็นที่ประดิษฐานพระพุทธชินราช ซึ่งได้รับการยกย่องว่าเป็นพระพุทธรูปที่งดงามที่สุดในประเทศไทย นอกจากนี้ภายในบริเวณวัดยังมีพระปรางค์ประธาน และพระอัฏฐารส ซึ่งเป็นสถาปัตยกรรมสำคัญที่สะท้อนถึงประวัติศาสตร์อันยาวนานของวัดแห่งนี้
+                </p>
+
+                <button id="readMoreBtn">อ่านเพิ่มเติม</button>
+            </div>
+        </section>
+
+        <section id="attractions" class="section-container">
+            <h2>สิ่งศักดิ์สิทธิ์และสถานที่สำคัญ</h2>
+            <div class="attraction-grid">
+                <div class="attraction-card">
+                    <img src="https://via.placeholder.com/400x300?text=พระพุทธชินราช" alt="พระพุทธชินราช">
+                    <h3>พระพุทธชินราช</h3>
+                    <p>พระพุทธรูปปางมารวิชัยที่ได้รับการยกย่องว่างดงามที่สุดในประเทศไทย สร้างขึ้นในสมัยพระมหาธรรมราชาที่ 1 (พญาลิไท) เป็นที่เคารพสักการะของพุทธศาสนิกชนทั่วโลก</p>
+                </div>
+                <div class="attraction-card">
+                    <img src="https://via.placeholder.com/400x300?text=พระปรางค์ประธาน" alt="พระปรางค์ประธาน">
+                    <h3>พระปรางค์ประธาน</h3>
+                    <p>สถาปัตยกรรมที่โดดเด่นภายในวัด ภายในประดิษฐานพระบรมสารีริกธาตุ เป็นอีกหนึ่งจุดสำคัญที่นักท่องเที่ยวและพุทธศาสนิกชนนิยมมาสักการะ</p>
+                </div>
+                <div class="attraction-card">
+                    <img src="https://via.placeholder.com/400x300?text=พระอัฏฐารส" alt="พระอัฏฐารส">
+                    <h3>พระอัฏฐารส</h3>
+                    <p>พระพุทธรูปยืนขนาดใหญ่ศิลปะสุโขทัย ประดิษฐานอยู่บริเวณด้านหลังวิหารหลวง สร้างในสมัยเดียวกับพระพุทธชินราช มีความสูงถึง 18 ศอก</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section-container">
+            <h2>แกลเลอรีภาพถ่าย</h2>
+            <div class="gallery-grid">
+                <img src="https://via.placeholder.com/600x400?text=วัดใหญ่1" alt="ภาพบรรยากาศวัด1" id="img1">
+                <img src="https://via.placeholder.com/600x400?text=วัดใหญ่2" alt="ภาพบรรยากาศวัด2" id="img2">
+                <img src="https://via.placeholder.com/600x400?text=วัดใหญ่3" alt="ภาพบรรยากาศวัด3" id="img3">
+                <img src="https://via.placeholder.com/600x400?text=วัดใหญ่4" alt="ภาพบรรยากาศวัด4" id="img4">
+            </div>
+        </section>
+
+        <section id="contact" class="section-container">
+            <h2>แผนที่และข้อมูลการเดินทาง</h2>
+            <div class="contact-info">
+                <p><i class="fas fa-map-marker-alt"></i> *ที่อยู่:* ถนนพุทธบูชา ตำบลในเมือง อำเภอเมืองพิษณุโลก จังหวัดพิษณุโลก</p>
+                <p><i class="fas fa-clock"></i> *เวลาเปิด-ปิด:* 06:00 - 18:00 น.</p>
+                <p><i class="fas fa-car"></i> *การเดินทาง:* วัดตั้งอยู่ใจกลางเมือง สามารถเดินทางด้วยรถยนต์ส่วนตัวหรือรถสาธารณะได้อย่างสะดวก</p>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3810.1585642879555!2d100.25708811481545!3d16.82025178841772!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e4c632e185c7f9%3A0x6331a98c8728a306!2sWat%20Phra%20Si%20Rattana%20Mahathat%20Woramahawihan!5e0!3m2!1sth!2sth!4v1626021111111!5m2!1sth!2sth" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>สร้างสรรค์โดย JourneyScape - เพื่อการเรียนรู้และนำเสนอ</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
